@@ -7,7 +7,19 @@ Welcome to the homework exercise for the role of iOS Engineer at Redbubble. We'r
 This project is a partial implementation of the first screen in the following design. It contains a grid of artworks and products.
 
 - [Design mockups](./mockups)
-- [Style guide](https://redbubble.design/foundations/color)
+
+**Colours** (from the Redbubble design system)
+
+| Use | Hex |
+| --- | --- |
+| Text | `#40354E` |
+| Muted text | `#8C95A5` |
+| Primary | `#FF596F` |
+| Neutral 100 (backgrounds) | `#F2F2F6` |
+| Neutral 200 (borders) | `#D6DADF` |
+| White | `#FFFFFF` |
+
+The font is Montserrat. Weights: 400 regular, 600 bold.
 
 # Next steps...
 
